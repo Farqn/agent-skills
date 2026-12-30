@@ -1,0 +1,7 @@
+# Force LF line endings for key text files so CI and cross-platform checkouts stay consistent
+.gitignore linguist-generated=true
+*.yml text eol=lf
+*.yaml text eol=lf
+*.md text eol=lf
+*.mjs text eol=lf
+*.json text eol=lf

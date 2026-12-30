@@ -77,7 +77,7 @@ the agent should ask or flag the ambiguity before recommending a change.
 7. Review session fixation and hijacking risks:
    - Check whether session identifiers are regenerated after login or privilege changes.
    - Look for predictable session IDs or reuse of old sessions.
-   - Flag binding gaps, such as missing user-agent or attendance signals when they are appropriate.
+   - Flag binding gaps, such as missing user-agent or device signals when they are appropriate.
 8. Review OAuth and federation boundaries:
    - Identify redirect handling, state parameters, and code or token exchange safety.
    - Look for open redirectors, mismatched redirect URIs, or token confusion risks.

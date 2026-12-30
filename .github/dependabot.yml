@@ -8,3 +8,5 @@ updates:
     labels:
       - dependencies
       - automated
+    commit-message:
+      prefix: "chore(deps)"

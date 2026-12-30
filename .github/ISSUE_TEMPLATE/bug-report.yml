@@ -1,5 +1,5 @@
 name: bug-report
-about: Report a broken, ambiguous, or incorrectly triggering skill
+description: Report a broken, ambiguous, or incorrectly triggering skill
 title: "[Bug] "
 labels: ["bug"]
 body:

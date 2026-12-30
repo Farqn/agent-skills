@@ -34,7 +34,7 @@ This Code of Conduct applies within all project spaces, and also applies when an
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers responsible for enforcement at the issue tracker. All complaints will be reviewed and investigated promptly and fairly.
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project maintainers responsible for enforcement. Complaints need a private contact channel; please ask the maintainer for the current preferred contact before sending a report. Do not publish private contact details in this file.
 
 All project maintainers are obligated to respect the privacy and security of the reporter of any incident.
 

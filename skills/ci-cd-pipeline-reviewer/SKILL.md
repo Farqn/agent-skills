@@ -124,7 +124,7 @@ Return a Markdown report with the following structure:
 
 ### Example Prompt
 
-> Please review the ci-cd-pipeline-reviewer skill on our main GitHub Actions workflow. It runs lint, tests, build, and deploy to staging. There have been slow runs and a few intermittent deploy failures. Here are the workflow file, the deploy job permissions, and the recent timing pattern.
+> Please run the ci-cd-pipeline-reviewer skill on our main GitHub Actions workflow. It runs lint, tests, build, and deploy to staging. There have been slow runs and a few intermittent deploy failures. Here are the workflow file, the deploy job permissions, and the recent timing pattern.
 
 ### Expected Output Summary
 

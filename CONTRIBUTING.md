@@ -22,7 +22,7 @@ Open the copied `SKILL.md` and fill every section. Follow these rules:
 
 - Keep the YAML frontmatter at the top. Set `name` to the exact folder name, `category` to one of `security | engineering | review | testing | debugging | documentation | performance | database | workflow`, `tags` as a YAML list, and `version` as a semver string.
 - Write a `description` between 60 and 350 characters. Make it action-oriented: say what the skill does and when an agent should trigger it. Avoid marketing fluff.
-- Keep the eight required `##` headings in this exact order: Purpose & Scope, When to Use / When NOT to Use, Inputs & Prerequisites, Step-by-Step Workflow, Output Format, Guardrails & Anti-Patterns, and Example Prompt & Expected Output Summary.
+- Keep the seven required `##` headings in this exact order: Purpose & Scope, When to Use / When NOT to Use, Inputs & Prerequisites, Step-by-Step Workflow, Output Format, Guardrails & Anti-Patterns, and Example Prompt & Expected Output Summary.
 - Write deterministic, numbered steps in the workflow. Avoid vague advice like "check carefully" or "review thoroughly".
 - Add concrete guardrails. State what the agent must NOT do.
 - Include one realistic copy-paste prompt and a short preview of good output.

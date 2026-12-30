@@ -70,7 +70,7 @@ When you report a vulnerability responsibly:
 4. We will coordinate disclosure so users are not exposed unnecessarily.
 
 We aim to be practical and respectful. Complex reports may need discussion before a fix is
-available. Reports that are clear, reproducible, andSpecific are easiest to act on.
+available. Reports that are clear, reproducible, and specific are easiest to act on.
 
 ## Public Disclosure
 

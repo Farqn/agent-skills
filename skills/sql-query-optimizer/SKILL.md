@@ -62,7 +62,7 @@ The agent should not invent optimizer behavior. If the plan is missing or the sc
    - Watch for implicit type conversions and collation surprises that block index usage.
 3. Evaluate indexes:
    - Determine whether the query needs a new index, a better index, or fewer indexes.
-   - For composite indexes, put the most selective and most frequently filtered columns first in a way that matches the query patterns.
+   - For composite indexes, put equality columns first, then sort or range columns, in an order that matches the query patterns; verify the result with the query plan.
    - Consider covering indexes when the query can be satisfied from the index without a second lookup.
    - Avoid adding indexes that help one query but hurt write throughput or create overlapping redundancy.
 4. Examine join strategy:

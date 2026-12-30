@@ -109,10 +109,7 @@ Invoke-WebRequest -Uri https://raw.githubusercontent.com/Farqn/agent-skills/main
 | testing | load-and-stress-test-spec | Define realistic load profiles, concurrency targets, bottleneck hypotheses, and pass/fail gates for load and stress testing | [./skills/load-and-stress-test-spec/SKILL.md](./skills/load-and-stress-test-spec/SKILL.md) |
 | testing | mutation-and-boundary-audit | Spot weak assertions, missing boundary values, and dead branches in test suites, then recommend stronger checks | [./skills/mutation-and-boundary-audit/SKILL.md](./skills/mutation-and-boundary-audit/SKILL.md) |
 | testing | test-generator | Generate edge-case-driven unit and integration tests using Arrange-Act-Assert and boundary value analysis | [./skills/test-generator/SKILL.md](./skills/test-generator/SKILL.md) |
-| engineering | api-client-resilience | Design and review outbound HTTP and SDK clients for timeouts, exponential backoff with jitter, idempotency keys, circuit breakers, rate-limit header handling, and graceful degradation | [./skills/api-client-resilience/SKILL.md](./skills/api-client-resilience/SKILL.md) |
-| engineering | cache-invalidation-strategy | Choose TTLs, write-through and write-behind patterns, stampede guards, and consistency trade-offs so caches help performance without serving stale data | [./skills/cache-invalidation-strategy/SKILL.md](./skills/cache-invalidation-strategy/SKILL.md) |
 | engineering | cli-ux-and-exit-codes | Audit CLI flags, --json output, TTY versus non-TTY behavior, and standard exit codes so command-line tools behave predictably and are easy to script | [./skills/cli-ux-and-exit-codes/SKILL.md](./skills/cli-ux-and-exit-codes/SKILL.md) |
-| engineering | data-modeling-normalizer | Review relational schemas for missing foreign keys, weak constraints, poor enum usage, and historical modeling gaps | [./skills/data-modeling-normalizer/SKILL.md](./skills/data-modeling-normalizer/SKILL.md) |
 | engineering | event-schema-evolution | Manage broker and webhook event schema versioning, upcasting, and consumer rollout order so event changes ship without breaking existing consumers | [./skills/event-schema-evolution/SKILL.md](./skills/event-schema-evolution/SKILL.md) |
 | engineering | frontend-accessibility-audit | Audit HTML, JSX, and UI components against WCAG basics: semantic landmarks, keyboard navigation, focus management, ARIA misuse, color contrast, form labels and errors, alt text, and screen-reader announcements | [./skills/frontend-accessibility-audit/SKILL.md](./skills/frontend-accessibility-audit/SKILL.md) |
 | engineering | monolith-to-modular-boundary | Carve module boundaries, break circular dependencies, and tighten public APIs so a large codebase can be split or understood in smaller, safer pieces | [./skills/monolith-to-modular-boundary/SKILL.md](./skills/monolith-to-modular-boundary/SKILL.md) |
@@ -128,7 +125,6 @@ Invoke-WebRequest -Uri https://raw.githubusercontent.com/Farqn/agent-skills/main
 | documentation | openapi-spec-generator | Generate accurate OpenAPI specs from route handlers, schemas, and auth definitions, with clear paths, parameters, request and response shapes, and error cases | [./skills/openapi-spec-generator/SKILL.md](./skills/openapi-spec-generator/SKILL.md) |
 | documentation | docs-writer | Write READMEs, quickstarts, API references, and ADRs with scannable structure and working copy-paste snippets | [./skills/docs-writer/SKILL.md](./skills/docs-writer/SKILL.md) |
 | performance | api-client-resilience | Design and review outbound HTTP and SDK clients for timeouts, exponential backoff with jitter, idempotency keys, circuit breakers, rate-limit header handling, and graceful degradation | [./skills/api-client-resilience/SKILL.md](./skills/api-client-resilience/SKILL.md) |
-| performance | backup-restore-drill-planner | Plan RPO- and RTO-aligned backups, integrity checks, and restore drills so recovery is verified before a real disaster forces it | [./skills/backup-restore-drill-planner/SKILL.md](./skills/backup-restore-drill-planner/SKILL.md) |
 | performance | cache-invalidation-strategy | Choose TTLs, write-through and write-behind patterns, stampede guards, and consistency trade-offs so caches help performance without serving stale data | [./skills/cache-invalidation-strategy/SKILL.md](./skills/cache-invalidation-strategy/SKILL.md) |
 | performance | cost-and-finops-estimator | Model unit economics across compute, egress, storage, and LLM or API token usage so teams can estimate cost drivers and compare options | [./skills/cost-and-finops-estimator/SKILL.md](./skills/cost-and-finops-estimator/SKILL.md) |
 | performance | opentelemetry-tracing-review | Audit OpenTelemetry tracing for span boundaries, context propagation, cardinality, and sampling config so traces stay useful and economical | [./skills/opentelemetry-tracing-review/SKILL.md](./skills/opentelemetry-tracing-review/SKILL.md) |
@@ -149,7 +145,7 @@ Invoke-WebRequest -Uri https://raw.githubusercontent.com/Farqn/agent-skills/main
 ## Creating & Validating a Skill
 
 1. Copy the template: `cp templates/SKILL.template.md skills/<your-skill-name>/SKILL.md`
-2. Write a high-signal skill using the required frontmatter and eight sections.
+2. Write a high-signal skill using the required frontmatter and seven sections.
 3. Run the validator: `npm run validate`
 
 For the full step-by-step guide, including how to update the README catalog and open a pull request, see [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -114,12 +114,18 @@ export function parseFrontmatter(text) {
 
 function getHeadingsInOrder(text) {
   const seen = [];
-  for (const heading of REQUIRED_HEADINGS) {
-    if (text.includes(heading)) {
+  const lines = text.split(/\r?\n/);
+  for (const line of lines) {
+    const heading = REQUIRED_HEADINGS.find((h) => line === h);
+    if (heading) {
       seen.push(heading);
     }
   }
-  return seen;
+  const missing = REQUIRED_HEADINGS.filter((h) => !seen.includes(h));
+  if (missing.length > 0) {
+    return { seen, missing };
+  }
+  return { seen, missing: [] };
 }
 
 function validateSkill(skillDir) {
@@ -181,13 +187,36 @@ function validateSkill(skillDir) {
         errors.push(`FAIL: category "${category}" is not valid`);
       }
     }
+
+    if ("tags" in frontmatter) {
+      if (!Array.isArray(frontmatter.tags)) {
+        errors.push('FAIL: frontmatter "tags" is not a list');
+      }
+    } else {
+      errors.push('FAIL: missing required frontmatter key "tags"');
+    }
+
+    if ("version" in frontmatter) {
+      const version = typeof frontmatter.version === "string" ? frontmatter.version : "";
+      if (!/^\d+\.\d+\.\d+/.test(version)) {
+        errors.push(`FAIL: frontmatter "version" is not semver: "${version}"`);
+      }
+    } else {
+      errors.push('FAIL: missing required frontmatter key "version"');
+    }
   }
 
-  const seenHeadings = getHeadingsInOrder(text);
-  if (seenHeadings.length !== REQUIRED_HEADINGS.length) {
-    const missing = REQUIRED_HEADINGS.filter((h) => !seenHeadings.includes(h));
-    for (const h of missing) {
+  const headingCheck = getHeadingsInOrder(text);
+  if (headingCheck.missing.length > 0) {
+    for (const h of headingCheck.missing) {
       errors.push(`FAIL: missing required heading "${h}"`);
+    }
+  }
+  const ordered = REQUIRED_HEADINGS.filter((h) => headingCheck.seen.includes(h));
+  if (ordered.join("\n") !== REQUIRED_HEADINGS.join("\n")) {
+    const badIndex = headingCheck.seen.findIndex((h, i) => h !== REQUIRED_HEADINGS[i]);
+    if (badIndex >= 0) {
+      errors.push(`FAIL: heading order is wrong; expected "${REQUIRED_HEADINGS[badIndex]}" at position ${badIndex + 1}`);
     }
   }
 

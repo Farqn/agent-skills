@@ -1,5 +1,5 @@
 name: new-skill-proposal
-about: Propose a new AI Agent Skill for this repository
+description: Propose a new AI Agent Skill for this repository
 title: "[Skill Proposal] "
 labels: ["skill-proposal"]
 body:

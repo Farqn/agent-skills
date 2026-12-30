@@ -212,8 +212,7 @@ function validateSkill(skillDir) {
       errors.push(`FAIL: missing required heading "${h}"`);
     }
   }
-  const ordered = REQUIRED_HEADINGS.filter((h) => headingCheck.seen.includes(h));
-  if (ordered.join("\n") !== REQUIRED_HEADINGS.join("\n")) {
+  if (headingCheck.seen.join("\n") !== REQUIRED_HEADINGS.join("\n")) {
     const badIndex = headingCheck.seen.findIndex((h, i) => h !== REQUIRED_HEADINGS[i]);
     if (badIndex >= 0) {
       errors.push(`FAIL: heading order is wrong; expected "${REQUIRED_HEADINGS[badIndex]}" at position ${badIndex + 1}`);

@@ -1,6 +1,8 @@
 # Dependencies
 node_modules/
 
+Tutor/
+
 # Build and output
 .env
 .env.local

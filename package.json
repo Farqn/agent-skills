@@ -1,0 +1,14 @@
+{
+  "name": "agent-skills",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reusable AI Agent Skills (SKILL.md format) for coding agents — Cursor, Claude Code, Windsurf, Antigravity, MCP runners, and custom agents.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Farqn/agent-skills.git"
+  },
+}

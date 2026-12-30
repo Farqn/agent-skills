@@ -1,0 +1,48 @@
+name: bug-report
+about: Report a broken, ambiguous, or incorrectly triggering skill
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to report a problem with an existing skill. Include the exact skill path and enough context to reproduce the issue.
+  - type: input
+    id: skill-path
+    attributes:
+      label: Skill path
+      description: The path to the affected SKILL.md, for example `skills/security-audit/SKILL.md`.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Bug kind
+      options:
+        - Ambiguous instructions
+        - False trigger / over-triggering
+        - Missing guardrail
+        - Wrong or outdated output format
+        - Validation failure (frontmatter, headings, placeholders)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Describe the actual behavior or confusion. Include the agent, prompt, and any output that showed the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should the skill have done or said instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproducible example
+      description: Any prompt, diff, file, or step that reliably reproduces the issue. Keep secrets out of this field.

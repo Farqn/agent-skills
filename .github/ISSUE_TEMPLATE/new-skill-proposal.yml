@@ -1,0 +1,60 @@
+name: new-skill-proposal
+about: Propose a new AI Agent Skill for this repository
+title: "[Skill Proposal] "
+labels: ["skill-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to propose a new skill. A good proposal describes a specific, repeatable task an AI coding agent can perform with clear inputs, steps, and outputs.
+  - type: input
+    id: skill-name
+    attributes:
+      label: Skill name (kebab-case)
+      description: The folder name and `name` field in SKILL.md frontmatter. Use lowercase letters, digits, and single hyphens only.
+      placeholder: "example: log-analysis"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Pick the closest category. The skill can later live under `skills/<skill-name>/`.
+      options:
+        - security
+        - engineering
+        - review
+        - testing
+        - debugging
+        - documentation
+        - performance
+        - database
+        - workflow
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem this skill solves
+      description: Describe the concrete task or pain point. What does the agent do start to finish?
+    validations:
+      required: true
+  - type: textarea
+    id: trigger
+    attributes:
+      label: Trigger criteria
+      description: When should an agent invoke this skill? List concrete signals, file types, or context that should trigger it, and situations where it should NOT trigger.
+    validations:
+      required: true
+  - type: textarea
+    id: example-prompt
+    attributes:
+      label: Example prompt
+      description: One realistic prompt a developer would paste into their agent.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Optional notes
+      description: Existing patterns to reuse, related skills, guardrails, or implementation concerns.

@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+ Tutor/
+
+# Build and output
+.env
+.env.local
+.env.*.local
+dist/
+build/
+coverage/
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+tmp/
+Temp/
+*.bak
+*.swp
+*~
+
+# Editor and OS artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.sublime-*
+*.sublime-project
+*.sublime-workspace
+
+# Debug and scratch
+debug-*.mjs
+*.debug.*
+scratch/
+notes/
+*.md~
